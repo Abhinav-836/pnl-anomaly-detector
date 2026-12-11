@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+output/detector_state.json
+output/scored_transactions.csv
